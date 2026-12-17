@@ -1,6 +1,6 @@
 cask "melaffeine" do
-  version "0.1.28"
-  sha256 "f3c828d3d92f440dcf4f4c5f29cf2a99d31284ae7e8187af27d0712c2402bbae"
+  version "0.1.30"
+  sha256 "68bc0f83473ed8c1f22c408a3f3d4b86920411aa286495fcdfb912f62d5282cc"
 
   url "https://github.com/anntnzrb/Melaffeine/releases/download/v#{version}/Melaffeine-aarch64-apple-darwin.zip"
   name "Melaffeine"
