@@ -14,4 +14,5 @@ brew tap anntnzrb/tap
 
 | Name | Description | Install |
 | :--- | :--- | :--- |
+| **cajon** | Workspaces for macOS in the style of dwm and i3, without tiling | `brew install --cask anntnzrb/tap/cajon` |
 | **Melaffeine** | Native macOS menu-bar utility to prevent sleep | `brew install --cask anntnzrb/tap/melaffeine` |
