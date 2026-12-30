@@ -1,6 +1,6 @@
 cask "cajon" do
-  version "0.2.0"
-  sha256 "74347202c872a7869dfc01677405bb444d7f656b0aae75baab101c4942940813"
+  version "0.2.1"
+  sha256 "3e24ccece48f22a7c7710d8bc77f06782f9b6c3869f1f543af8f3797d53c576e"
 
   url "https://github.com/anntnzrb/cajon/releases/download/v#{version}/cajon.zip"
   name "cajon"
@@ -34,8 +34,9 @@ cask "cajon" do
       ]
 
   caveats <<~EOS
-    Open cajon once. It asks for the permission to control windows, and starts at every login:
+    Open cajon once, and allow it to control windows. It starts at every login:
       open -a cajon
+      https://github.com/anntnzrb/cajon/blob/main/docs/install.md#allow-it-to-control-windows
 
     To remove it with its settings and its permission:
       brew uninstall --zap cajon
