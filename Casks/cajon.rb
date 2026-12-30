@@ -1,6 +1,6 @@
 cask "cajon" do
-  version "0.1.0"
-  sha256 "c1be71492d3fa0c19c3569fbe6f1462870f18872dda0c79c98f1c351e2491810"
+  version "0.2.0"
+  sha256 "74347202c872a7869dfc01677405bb444d7f656b0aae75baab101c4942940813"
 
   url "https://github.com/anntnzrb/cajon/releases/download/v#{version}/cajon.zip"
   name "cajon"
@@ -28,6 +28,7 @@ cask "cajon" do
         must_succeed: false,
       },
       trash:  [
+        "~/.config/cajon",
         "~/Library/Application Support/cajon",
         "~/Library/Logs/cajon.log",
       ]
