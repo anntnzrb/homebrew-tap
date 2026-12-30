@@ -1,6 +1,6 @@
 cask "cajon" do
-  version "0.2.1"
-  sha256 "3e24ccece48f22a7c7710d8bc77f06782f9b6c3869f1f543af8f3797d53c576e"
+  version "0.2.2"
+  sha256 "d762a0b308158d0b4f0c3cc8cb4761f77f549f3ac00dd20287d8d610ef874c54"
 
   url "https://github.com/anntnzrb/cajon/releases/download/v#{version}/cajon.zip"
   name "cajon"
