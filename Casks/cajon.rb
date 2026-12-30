@@ -1,6 +1,6 @@
 cask "cajon" do
-  version "0.3.0"
-  sha256 "d13ba49b02c28183537dbf4c625e2d80179931ffb12e7cff64153c46f801852f"
+  version "0.3.1"
+  sha256 "dcbf6fb542058516c45dc6a17bcccd48ac4b897f50eed89150cc436f3eaddaed"
 
   url "https://github.com/anntnzrb/cajon/releases/download/v#{version}/cajon.zip"
   name "cajon"
@@ -12,6 +12,10 @@ cask "cajon" do
 
   app "cajon.app"
   binary "#{appdir}/cajon.app/Contents/MacOS/cajon"
+  manpage "#{appdir}/cajon.app/Contents/Resources/cajon.1"
+  bash_completion "#{appdir}/cajon.app/Contents/Resources/completions/cajon.bash"
+  zsh_completion "#{appdir}/cajon.app/Contents/Resources/completions/_cajon"
+  fish_completion "#{appdir}/cajon.app/Contents/Resources/completions/cajon.fish"
 
   # Apple has not notarized the app, so macOS would refuse to open it.
   postflight_steps do
